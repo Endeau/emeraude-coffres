@@ -5,7 +5,7 @@ schemaVersion = "0.0.1"
 # Nom de l'équipe Thunderstore qui publie le mod (à remplir, voir README.md)
 namespace = "Emeraude"
 name = "EmeraudeCoffres"
-versionNumber = "1.4.0"
+versionNumber = "1.4.1"
 description = "Craft From Containers fix: recipes that accept any one of several ingredients (like any fish at the food preparation table) now find that ingredient in nearby chests."
 websiteUrl = ""
 containsNsfwContent = false

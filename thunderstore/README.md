@@ -4,7 +4,8 @@ Two crafting improvements for [Craft From Containers](https://thunderstore.io/c/
 
 - recipes that accept any one of several ingredients, like any fish at the food preparation table, now find that ingredient in nearby chests;
 - two buttons next to Craft: **x10** and **All**, which makes as many items as possible at once;
-- the server sets the chest range and the stonecutter's build range for every player.
+- the server sets the chest range and the stonecutter's build range for every player;
+- a chest's panel stays open up to 8 m from the chest instead of 4 m, so stacked or high chests no longer open without showing their contents.
 
 > Available in **English** (default) and **French**, see [Configuration](#configuration). *(Version française plus bas.)*
 
@@ -34,6 +35,10 @@ Craft From Containers reads its range (`ContainerRange`, 10 m by default) in eac
 
 The server also multiplies the stonecutter's build range by `Server.StonecutterRangeMultiplier` (1.5 by default) for every player. The area where monsters don't spawn around the stonecutter follows its build range, so it grows too.
 
+## Chest panel closing distance
+
+The base game lets you open a chest whose surface is within 5 m of your eyes, but closes its panel as soon as the chest's base is more than 4 m from your feet. A chest stacked high, or opened from a little far away, made its sound and lifted its lid, then showed no panel. The panel now closes at `Chests.CloseDistance` (8 m by default, like chests on ships with BuildOnShip), and beyond that it stays open while the chest's surface is within reach.
+
 ## Installation
 
 Install it on **every player's game**, next to Craft From Containers. Install it on the server too for the server to set these ranges; without it on the server, each player keeps the base ranges.
@@ -45,6 +50,7 @@ Install it on **every player's game**, next to Craft From Containers. Install it
 | Setting | Default | Effect |
 |---|---|---|
 | `General.Language` | `English` | `English` or `French`: language of the in-game messages |
+| `Chests.CloseDistance` | `8` | Distance in meters between you and a chest's base at which its panel closes (4 to 20). `4` = base game |
 | `Server.ContainerRange` | `15` | Server only: chest range in meters sent to every player (0 to 100). `0` = each player keeps their own |
 | `Server.StonecutterRangeMultiplier` | `1.5` | Server only: multiplies the stonecutter's build range for every player (1 to 5). `1` = base game |
 
@@ -56,7 +62,8 @@ Deux améliorations de fabrication pour les joueurs de [Craft From Containers](h
 
 - les recettes qui acceptent un ingrédient au choix, comme n'importe quel poisson à la table de préparation, trouvent désormais cet ingrédient dans les coffres proches ;
 - deux boutons à côté de « Fabriquer » : **x10** et **Tout**, qui fabrique autant d'exemplaires que possible d'un coup ;
-- le serveur fixe la portée des coffres et la portée de construction de l'établi en pierre pour tous les joueurs.
+- le serveur fixe la portée des coffres et la portée de construction de l'établi en pierre pour tous les joueurs ;
+- le panneau d'un coffre reste ouvert jusqu'à 8 m du coffre au lieu de 4 m : les coffres empilés ou en hauteur ne s'ouvrent plus sans afficher leur contenu.
 
 ## Le problème
 
@@ -83,6 +90,10 @@ Un bouton est grisé quand il n'y a pas assez. Ils sont cachés pour les amélio
 Craft From Containers lit sa portée (`ContainerRange`, 10 m par défaut) dans les réglages de chaque joueur. Avec ce mod sur le serveur, le serveur envoie son `Server.ContainerRange` (15 m par défaut) à chaque joueur quand il apparaît. Elle remplace sa portée tant qu'il joue sur ce serveur, sans modifier son fichier, et il retrouve la sienne en partant. `0` laisse chacun garder la sienne.
 
 Le serveur multiplie aussi la portée de construction de l'établi en pierre par `Server.StonecutterRangeMultiplier` (1,5 par défaut) pour chaque joueur. La zone où les monstres n'apparaissent pas autour de l'établi suit sa portée, elle s'agrandit donc aussi.
+
+## Distance de fermeture des coffres
+
+Le jeu de base laisse ouvrir un coffre dont la surface est à moins de 5 m des yeux, mais referme son panneau dès que le pied du coffre est à plus de 4 m des pieds du joueur. Un coffre empilé en hauteur, ou ouvert d'un peu loin, faisait son bruit et levait son couvercle sans afficher de panneau. Le panneau se referme maintenant à `Chests.CloseDistance` (8 m par défaut, comme les coffres de bateau avec BuildOnShip), et au-delà il reste ouvert tant que la surface du coffre est à portée de main.
 
 ## Installation et réglages
 

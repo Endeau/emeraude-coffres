@@ -19,7 +19,7 @@ namespace EmeraudeCoffres
     {
         public const string Guid = "emeraude.coffres";
         public const string Name = "Emeraude Coffres";
-        public const string Version = "1.4.0";
+        public const string Version = "1.4.1";
         const string CraftFromContainersGuid = "aedenthorn.CraftFromContainers";
 
         internal static ConfigEntry<Language> Lang;
@@ -36,6 +36,7 @@ namespace EmeraudeCoffres
                 return;
             }
             Range.Bind(Config);
+            AutoClosePatch.Bind(Config);
             new Harmony(Guid).PatchAll(typeof(Plugin).Assembly);
             Logger.LogInfo($"{Name} {Version} loaded");
         }

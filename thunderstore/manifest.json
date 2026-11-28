@@ -1,6 +1,6 @@
 {
   "name": "EmeraudeCoffres",
-  "version_number": "1.4.0",
+  "version_number": "1.4.1",
   "website_url": "",
   "description": "Craft From Containers fix: recipes that accept any one of several ingredients (like any fish at the food preparation table) now find that ingredient in nearby chests.",
   "dependencies": [

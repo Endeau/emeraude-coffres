@@ -14,6 +14,7 @@ l'historique dans [thunderstore/CHANGELOG.md](thunderstore/CHANGELOG.md).
 | `src/L.cs` | Textes anglais / français (`General.Language`) |
 | `src/Chests.cs` | `Player.HaveRequirementItems` (postfix), `InventoryGui.DoCrafting` (prefix) |
 | `src/Range.cs` | Portées imposées par le serveur : RPC demandé à `Player.OnSpawned`, réponse avec `Server.ContainerRange` et `Server.StonecutterRangeMultiplier`, appliqués à `maxRange` de Craft From Containers (sans sauvegarde) et au `m_rangeBuild` de `piece_stonecutter` (prefab et instances), rétablis à `ZNet.OnDestroy` |
+| `src/AutoClose.cs` | `InventoryGui.UpdateContainer` (prefix/postfix, après BuildOnShip) : `m_autoCloseDistance` porté à `Chests.CloseDistance` le temps de l'appel, et au-delà tant que la surface du coffre (bornes des collisions) est à `Player.m_maxInteractDistance` des yeux ; journalise quand le panneau est caché faute de propriété réseau |
 | `thunderstore/` | Manifeste, icône, README et changelog du paquet |
 | `build.sh` / `publish.sh` | Compile et fabrique le paquet / publie sur Thunderstore |
 

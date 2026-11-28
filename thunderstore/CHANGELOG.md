@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.1 — 2026-11-27
+- A chest's panel now closes when you are more than 8 m from the chest's base, instead of 4 m (setting `Chests.CloseDistance`, 4 to 20). The base game lets you open a chest whose surface is within 5 m of your eyes, then closed the panel at 4 m from its base: a chest stacked high, or opened from a little far away, made its sound and lifted its lid but showed no panel. Beyond the setting, the panel still stays open while the chest's surface is within reach.
+- Log lines when a chest panel is hidden because this player does not own the chest yet, or closes because the chest is out of reach.
+
 ## 1.4.0 — 2026-11-20
 - The server sets the chest range for every player: setting `Server.ContainerRange` (15 m by default, 1.5 × Craft From Containers' 10 m) replaces Craft From Containers' `ContainerRange` while playing there, without changing the player's own file. `0` lets each player keep their own range.
 - The server also sets the stonecutter's build range: setting `Server.StonecutterRangeMultiplier` (1.5 by default) multiplies it for every player. The no-spawn area around the stonecutter follows the build range, so it grows too.
